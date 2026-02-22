@@ -1,0 +1,137 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  
+}
+
+.price-card{
+    max-width: 1100px;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+
+.card-header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    line-height: 1.5;
+    
+    
+}
+
+.cards p{
+     font-family: "Quicksand", cursive;
+  font-weight: 300;
+  font-size: 16px;
+
+}
+
+
+.starter{
+    max-width: 330px;
+    font-size: 16px;
+    border: 2px solid black;
+    padding: 15px;
+    margin-right: 10px;
+     border-radius: 15px;
+     background-color: #E4A518;
+     color: #1E2235;
+     border: none;
+  
+}
+
+
+.card-header p{
+    max-width: 450px;
+    display: flex;
+}
+
+.advance{
+    max-width: 330px;
+    font-size: 16px;
+     border: 2px solid black;
+     padding: 15px;
+    margin-right: 10px;
+     border-radius: 15px;
+    background-color: #1E2235;
+    color: #E4A518 ;
+    border: none;
+    position: relative;       
+
+}
+
+.advance span{
+    position: absolute;
+    top: 0px;
+    right: 20px;
+    background-color: #E4A518;
+    color: white;
+    border-radius: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    box-shadow: 2px 4px 1px ;
+}
+
+.pro{
+    max-width: 330px;
+    font-size: 16px;
+     border: 2px solid black;
+     padding: 15px;
+    border-radius: 15px;
+    background-color: #D8C7B5;
+    background-color: #E4A518;
+    color: #1E2235;
+    border: none;
+
+}
+
+.fa-solid{
+    font-size: 10px;
+}
+
+button{
+    width: 90%;
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+}
+
+.btn{
+    background-color: orangered;
+    border: none;
+    border-radius: 5px;
+}
+
+.fa-people-line{
+   font-size: 16px;
+}
+
+.starter:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+
+}
+
+.pro:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+}
+
+.advance:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 15px #E4A518;
+}
